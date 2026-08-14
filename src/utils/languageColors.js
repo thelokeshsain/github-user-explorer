@@ -1,0 +1,48 @@
+// GitHub standard language color map
+export const LANGUAGE_COLORS = {
+  JavaScript: '#f1e05a',
+  TypeScript: '#3178c6',
+  Python: '#3572A5',
+  Java: '#b07219',
+  'C++': '#f34b7d',
+  C: '#555555',
+  'C#': '#178600',
+  PHP: '#4F5D95',
+  HTML: '#e34c26',
+  CSS: '#563d7c',
+  Ruby: '#701516',
+  Go: '#00ADD8',
+  Rust: '#dea584',
+  Swift: '#F05138',
+  Kotlin: '#A97BFF',
+  Dart: '#00B4AB',
+  Shell: '#89e051',
+  Vue: '#41b883',
+  Svelte: '#ff3e00',
+  Lua: '#000080',
+  R: '#198CE7',
+  Scala: '#c22d40',
+  Elixir: '#6e4a7e',
+  Clojure: '#db5855',
+  Haskell: '#5e5086',
+  Zig: '#ec915c',
+  Solidity: '#AA6746',
+  Dockerfile: '#384d54',
+  Makefile: '#427819',
+  GraphQL: '#e10098',
+  Markdown: '#083fa1',
+  JupyterNotebook: '#DA5B0B',
+  'Jupyter Notebook': '#DA5B0B',
+  SCSS: '#c6538c',
+  Less: '#1d365d',
+  ObjectiveC: '#438eff',
+  'Objective-C': '#438eff',
+  Perl: '#0298c3',
+  Groovy: '#4298b8',
+  PowerShell: '#012456',
+};
+
+export const getLanguageColor = (language) => {
+  if (!language) return '#8b949e';
+  return LANGUAGE_COLORS[language] || '#58a6ff';
+};
