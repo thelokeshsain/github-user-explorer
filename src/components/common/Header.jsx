@@ -21,8 +21,8 @@ export function Header({ theme, onToggleTheme, onOpenCommandPalette, onGoHome })
             title="Search or jump (Ctrl+K)"
           >
             <Search size={16} />
-            <span style={{ display: 'none', md: 'inline' }}>Quick Search</span>
-            <span className="kbd-shortcut" style={{ margin: 0 }}>⌘K</span>
+            <span className="header-quick-search-text">Quick Search</span>
+            <span className="kbd-shortcut header-kbd" style={{ margin: 0 }}>⌘K</span>
           </button>
 
           <button
