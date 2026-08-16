@@ -1,56 +1,57 @@
-# ⚡ GitHub User Explorer
+# GitHub User Explorer
 
-A developer intelligence tool designed to search GitHub user profiles, analyze repository metrics, inspect recent public activity timelines, and navigate developer records with an integrated command palette.
+A React web application for searching GitHub profiles, inspecting public repositories, and viewing recent user activity via the GitHub REST API.
 
 🔗 **Live Demo:** [github-user-explorer-lokeshsain.vercel.app](https://github-user-explorer-lokeshsain.vercel.app)
 
 ---
 
-## ✨ Features
+## Features
 
-* **User Profile Search:** Instant lookups for any public GitHub account with bio, company, location, follower counts, and join dates.
-* **Repository Analytics:** Sort and filter public repositories by stars, forks, language, and update timestamps.
-* **Activity Timeline:** Track recent commits, pull requests, issue activities, and release contributions.
-* **Command Palette:** Keyboard-first search navigation (`Cmd/Ctrl + K`) for quick profile jumps.
-* **Search History:** Persists recently visited profiles for rapid switching.
+* **Profile Search:** Look up public GitHub users with bio, followers, following, and location.
+* **Repository Listing:** View and filter public repositories by language, stars, and update dates.
+* **Activity Timeline:** Review recent public event history and contributions.
+* **Command Palette:** Keyboard shortcut navigation for quick profile searching.
+* **Search History:** Keeps a local list of recently searched profiles.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-* **Framework:** React 18
+* **Frontend:** React 18
 * **Build Tool:** Vite 6
 * **Icons:** Lucide React
-* **Styling:** Custom CSS design system (`gitStyle.css`)
-* **API Integration:** GitHub REST API v3
+* **Styling:** CSS (`gitStyle.css`)
+* **API:** GitHub REST API v3
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 github-user-explorer/
 ├── src/
 │   ├── components/
-│   │   ├── activity/        # ActivityTimeline & contribution components
-│   │   ├── common/          # CommandPalette & modal helpers
-│   │   └── user/            # Profile card, repository list & stat badges
-│   ├── App.jsx              # Main application shell
+│   │   ├── activity/        # ActivityTimeline
+│   │   ├── common/          # CommandPalette, Header, Toast
+│   │   ├── profile/         # ProfileHero, StatsGrid
+│   │   └── search/          # HeroSearch, RecentSearches
+│   ├── App.jsx              # Main view
 │   └── main.jsx             # Entry point
-├── gitStyle.css             # Core application stylesheet
-├── vite.config.js           # Vite configuration
-├── package.json             # Dependencies & scripts
-└── LICENSE                  # MIT License
+├── gitStyle.css             # Stylesheet
+├── vite.config.js
+├── package.json
+└── LICENSE
 ```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-* **Node.js:** v18.0.0 or higher
-* **npm:** v9.0.0 or higher
+* Node.js (v18.0.0 or higher)
+* npm
 
 ### Installation
 
@@ -65,7 +66,7 @@ github-user-explorer/
    npm install
    ```
 
-3. **Start the development server:**
+3. **Start local server:**
    ```bash
    npm run dev
    ```
@@ -77,6 +78,6 @@ github-user-explorer/
 
 ---
 
-## 📄 License
+## License
 
-This project is licensed under the [MIT License](LICENSE).
+Licensed under the [MIT License](LICENSE).
