@@ -27,3 +27,27 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# --- Security Audit Template Additions ---
+!.env.template
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+!**/release-instructions.md
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+*firebase-adminsdk*.json
+credentials.json
+client_secret*.json
+secrets.yml
+secrets.yaml
+.npmrc
+.pypirc
+.netrc
+id_rsa
+id_ed25519
